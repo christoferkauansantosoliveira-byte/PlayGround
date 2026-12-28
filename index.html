@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>San Andreas — Streets of State</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud">
+  <div class="brand"><b>SAN</b><span>ANDREAS</span></div>
+  <div class="status"><div id="wanted">☆☆☆☆☆☆</div><div class="bars"><div class="armor"></div><div id="health"></div></div></div>
+  <div id="mission"><small>MISSION</small><b>WELCOME TO LOS SANTOS</b><span>Reach the marker</span></div>
+  <div id="weapon"><div id="weaponIcon">🔫</div><div><b id="ammo">17</b><small>/ 99</small></div></div>
+  <div id="cash">$00001500</div>
+  <canvas id="map" width="190" height="190"></canvas>
+</div>
+<div id="start"><div class="panel"><div class="logo"><i>GTA</i><b>SAN ANDREAS</b></div><p>THE STATE IS YOURS</p><button id="play">ENTER LOS SANTOS</button><small>WASD / ARROWS · MOUSE AIM · CLICK FIRE · E ENTER VEHICLE</small></div></div>
+<div id="toast"></div>
+<div id="controls"><button data-key="a">◀</button><button data-key="w">▲</button><button data-key="d">▶</button><button data-key="s">▼</button><button id="action">E</button><button id="fire">●</button></div>
+<script src="game.js"></script>
+</body>
+</html>
